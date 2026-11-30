@@ -78,7 +78,7 @@ msgstr ""
 #. type: Plain text
 #: docs/admin/80.advanced/45.certificate_custom.mdx:30
 #, no-wrap
-msgid "From Windows, scp can be used with Putty, by downloading the tool [pscp](http://the.earth.li/~sgtatham/putty/latest/x86/pscp.exe)\n"
+msgid "From Windows, scp can be used with Putty, by downloading the tool [pscp](https://the.earth.li/~sgtatham/putty/latest/x86/pscp.exe)\n"
 msgstr ""
 
 #. type: Plain text
