@@ -29,8 +29,8 @@ msgstr "Accéder au serveur par le réseau local"
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:6
 #, no-wrap
-msgid "After completing your server installation, it is possible that your domain will not be accessible through the local network. This is an issue known as [hairpinning](http://en.wikipedia.org/wiki/Hairpinning) - a feature that is not well supported by some internet routers.\n"
-msgstr "Une fois l'installation de votre serveur terminée, il est possible que votre domaine ne soit pas accessible via le réseau local. Il s'agit d'un problème connu sous le nom de [hairpinning](http://en.wikipedia.org/wiki/Hairpinning), une fonctionnalité qui n'est pas bien prise en charge par certains routeurs Internet.\n"
+msgid "After completing your server installation, it is possible that your domain will not be accessible through the local network. This is an issue known as [hairpinning](https://en.wikipedia.org/wiki/Hairpinning) - a feature that is not well supported by some internet routers.\n"
+msgstr "Une fois l'installation de votre serveur terminée, il est possible que votre domaine ne soit pas accessible via le réseau local. Il s'agit d'un problème connu sous le nom de [hairpinning](https://en.wikipedia.org/wiki/Hairpinning), une fonctionnalité qui n'est pas bien prise en charge par certains routeurs Internet.\n"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:8

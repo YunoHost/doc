@@ -23,7 +23,7 @@ msgstr ""
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:6
 #, no-wrap
-msgid "After completing your server installation, it is possible that your domain will not be accessible through the local network. This is an issue known as [hairpinning](http://en.wikipedia.org/wiki/Hairpinning) - a feature that is not well supported by some internet routers.\n"
+msgid "After completing your server installation, it is possible that your domain will not be accessible through the local network. This is an issue known as [hairpinning](https://en.wikipedia.org/wiki/Hairpinning) - a feature that is not well supported by some internet routers.\n"
 msgstr ""
 
 #. type: Plain text
@@ -102,4 +102,3 @@ msgstr ""
 #, no-wrap
 msgid "Add a line at the end of the file containing your server private IP followed by a space and your domain name\n"
 msgstr ""
-

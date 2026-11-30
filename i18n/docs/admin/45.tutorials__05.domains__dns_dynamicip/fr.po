@@ -35,8 +35,8 @@ msgstr "DNS avec une adresse IP dynamique"
 #. type: Fenced div block (warning)
 #: docs/admin/45.tutorials/05.domains/dns_dynamicip.mdx:5
 #, no-wrap
-msgid "Before going further, make sure your global IP address is dynamic with: [`ip.yunohost.org`](http://ip.yunohost.org/). The global IP address of your box changes almost every day.\n"
-msgstr "Avant de continuer, assurez-vous que votre adresse IP publique est dynamique avec : [`ip.yunohost.org`](http://ip.yunohost.org/). L'adresse IP publique de votre box change presque tous les jours.\n"
+msgid "Before going further, make sure your global IP address is dynamic with: [`ip.yunohost.org`](https://ip.yunohost.org/). The global IP address of your box changes almost every day.\n"
+msgstr "Avant de continuer, assurez-vous que votre adresse IP publique est dynamique avec : [`ip.yunohost.org`](https://ip.yunohost.org/). L'adresse IP publique de votre box change presque tous les jours.\n"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_dynamicip.mdx:10
@@ -66,15 +66,15 @@ msgstr "Voici quelques exemples de bureaux d'enregistrement, des sociétés aupr
 #: docs/admin/45.tutorials/05.domains/dns_dynamicip.mdx:24
 #, no-wrap
 msgid ""
-"- [OVH](http://ovh.com/)\n"
+"- [OVH](https://ovh.com/)\n"
 "- [GoDaddy](https://godaddy.com/)\n"
-"- [Gandi](http://gandi.net/)\n"
+"- [Gandi](https://gandi.net/)\n"
 "- [Namecheap](https://www.namecheap.com/)\n"
 "- [BookMyName](https://www.bookmyname.com/)\n"
 msgstr ""
-"- [OVH](http://ovh.com/)\n"
+"- [OVH](https://ovh.com/)\n"
 "- [GoDaddy](https://godaddy.com/)\n"
-"- [Gandi](http://gandi.net/)\n"
+"- [Gandi](https://gandi.net/)\n"
 "- [Namecheap](https://www.namecheap.com/)\n"
 "- [BookMyName](https://www.bookmyname.com/)\n"
 

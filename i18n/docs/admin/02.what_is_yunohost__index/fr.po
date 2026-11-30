@@ -133,7 +133,7 @@ msgstr ""
 #: docs/admin/02.what_is_yunohost/index.mdx:39
 #, no-wrap
 msgid "The name **YunoHost** comes from the jargon \"[Y U NO](https://knowyourmeme.com/memes/y-u-no-guy) Host\". The [Internet meme](https://en.wikipedia.org/wiki/Internet_meme) should illustrate it:\n"
-msgstr "Le nom **YunoHost** vient de l’argot Internet anglais « [Y U NO](https://knowyourmeme.com/memes/y-u-no-guy) Host » signifiant approximativement « Pourquoi toi ne pas héberger ». Ce [mème Internet](http://fr.wikipedia.org/wiki/M%C3%A8me_Internet) l’illustre:\n"
+msgstr "Le nom **YunoHost** vient de l’argot Internet anglais « [Y U NO](https://knowyourmeme.com/memes/y-u-no-guy) Host » signifiant approximativement « Pourquoi toi ne pas héberger ». Ce [mème Internet](https://fr.wikipedia.org/wiki/M%C3%A8me_Internet) l’illustre:\n"
 
 #. type: Plain text
 #: docs/admin/02.what_is_yunohost/index.mdx:42

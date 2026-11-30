@@ -16,17 +16,6 @@ The motivations for this new format is:
 
 However, this "v2" is not the end of the story and should be seen as an intermediate stage before a "v3" packaging. In particular this "v3" packaging should also formalize the handling of the system and app configurations files and ultimately rework the entire paradigm of the install/remove/upgrade/backup/restore scripts.
 
-### Adapting a v1 app to v2
-
-A script is available in [the apps_tools repository](https://github.com/YunoHost/apps_tools/tree/main/packaging_v2) and will attempt to convert what it can from the v1 format to the v2 format, in particular:
-
-- initializing a `manifest.toml` and prefilling it with info scrapped from the various scripts
-- comment out now-unecessary lines in the various scripts
-
-Usage: `python3 convert_app_to_packaging_v2.py /path/yo/your/app`
-
-This will edit the file in place and you should then carefully review and iterate over what the script did for you.
-
 ### Highlights of the new format
 
 The [example repo](https://github.com/YunoHost/example_ynh) illustrates the below.
