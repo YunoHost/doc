@@ -264,7 +264,7 @@ admin.allowed = "admins"   # Assuming the "admins" group exists (cf future devel
 - `url`: The relative URI corresponding to this permission. Typically `/` or `/something`. This property may be omitted for non-web permissions. Can also be a regex, prefixed by `re:` like `re:/api/[A-Z]*$`.
 - `show_tile`: (default: `true` if `url` is defined) Wether or not a tile should be displayed for that permission in the user portal
 - `allowed`: (default: nobody) The group initially allowed to access this perm, if `init_{perm}_permission` is not defined in the manifest questions. Note that the admin may tweak who is allowed/unallowed on that permission later on, this is only meant to **initialize** the permission.
-- `auth_header`: (default: `true`) Define for the URL of this permission, if SSOwat pass the authentication header to the application. Default is true
+- `auth_header`: (default: `"basic-with-password"`) Define whether for the URL of this permission, SSOwat will pass the authentication header to the application. Possible choices are `basic-with-password`, `basic-without-password` (i.e. username only) or `false`. If defined with an invalid value, the permission will be configured with the default `basic-with-password`.
 - `protected`: (default: `false`) Define if this permission is protected. If it is protected the administrator won't be able to add or remove the visitors group of this permission. Defaults to 'false'.
 - `additional_urls`: (default: none) List of additional URL for which access will be allowed/forbidden
 
