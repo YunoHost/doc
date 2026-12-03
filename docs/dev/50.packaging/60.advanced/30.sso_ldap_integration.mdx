@@ -117,7 +117,7 @@ The proper way to change `auth_header` permission is by updating the manifest in
 If for development purpose you want to change permission temporarily on an already installed app, you can edit the correponding permission in SSOwat config file `/etc/ssowat/conf.json` (noting that all changes will be removed at next config regeneration).
 
 :::note
-If for some reason you want the `Authorization` header to contain only the username but not the password, you can set `auth_header = "true"` in the manifest and then define the following app setting in a script: `ynh_app_setting_set --key=auth_header --value=basic-without-password`. To reverse this behavior and come back to default, you can delete the setting (or set its value to `basic-with-password`). However please note that as already mentioned no authentication should rely only on the username provided by the `Authorization` header, and also that this is planned for deprecation when the OIDC feature will be released.
+If for some reason you want the `Authorization` header to contain only the username but not the password, you can set `auth_header = true` in the manifest and then define the following app setting in a script: `ynh_app_setting_set --key=auth_header --value=basic-without-password`. To reverse this behavior and come back to default, you can delete the setting (or set its value to `basic-with-password`). However please note that as already mentioned no authentication should rely only on the username provided by the `Authorization` header, and also that this is planned for deprecation when the OIDC feature will be released.
 :::
 
 #### nginx-based configuration (preparing OIDC support)
