@@ -126,11 +126,11 @@ The manifest's `auth_header` property is going to be deprecated when OIDC suppor
 
 It takes to include the appropriate files in the `location` block of the app, app's page and/or app's endpoint (a sublocation accounts here for a subpermission in the legacy way):
 - If the app uses FastCGI (e.g. `fastcgi_pass` directive):
-    - [`fastcgi_params_no_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/fastcgi_params_no_auth) when authentication headers must not be forwarded (equivalent to `auth_header = "false"`)
-    - [`fastcgi_params_with_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/fastcgi_params_with_auth) when authentication headers should be forwarded (equivalent to `auth_header = "true"`)
+    - [`fastcgi_params_no_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/fastcgi_params_no_auth) when authentication headers must not be forwarded (equivalent to `auth_header = false`)
+    - [`fastcgi_params_with_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/fastcgi_params_with_auth) when authentication headers should be forwarded (equivalent to `auth_header = true`)
 - Else the app probably uses `proxy_pass` directive:
-    - [`proxy_params_no_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/proxy_params_no_auth) when authentication headers must not be forwarded (equivalent to `auth_header = "false"`)
-    - [`proxy_params_with_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/proxy_params_with_auth) when authentication headers should be forwarded (equivalent to `auth_header = "true"`)
+    - [`proxy_params_no_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/proxy_params_no_auth) when authentication headers must not be forwarded (equivalent to `auth_header = false`)
+    - [`proxy_params_with_auth`](https://github.com/YunoHost/yunohost/blob/dev/conf/nginx/proxy_params_with_auth) when authentication headers should be forwarded (equivalent to `auth_header = true`)
 
 :::note 
 For the apps configured to rely on the client-defined `Authorization` header, please note that this method will not be supported anymore after OIDC is released. For an app like a webmail which requires the full credentials, OIDC will come with an alternative solution based on the XOAUTH2 protocol (to be further documented around the feature's release date).
