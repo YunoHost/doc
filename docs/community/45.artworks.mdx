@@ -228,68 +228,23 @@ There are also opossum-flavored "neopossum" badges by
 [neopossum-emojis](https://codeberg.org/EeveeEuphoria/neopossum-emojis) set
 (*CC-BY-NC-SA 4.0*):
 
-<div style={{display: "flex", flexWrap: "wrap"}}>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![More info on the YunoHost app store](/img/artwork/badges/appstore-neopossum.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Report an issue](/img/artwork/badges/report-issue-neopossum.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-3.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-4.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-5.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-6.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-7.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-8.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-9.svg)
-
-</div>
-
-<div className="col col--4" style={{padding: "0.5rem"}}>
-
-![Neopossum badge](/img/artwork/badges/neopossum-10.svg)
-
-</div>
-
+<div style={{display: "flex", flexWrap: "wrap", alignItems: "center"}}>
+{[
+  {file: "appstore-neopossum.svg", alt: "More info on the YunoHost app store"},
+  {file: "report-issue-neopossum.svg", alt: "Report an issue"},
+  {file: "neopossum-3.svg", alt: "Neopossum badge"},
+  {file: "neopossum-4.svg", alt: "Neopossum badge"},
+  {file: "neopossum-5.svg", alt: "Neopossum badge"},
+  {file: "neopossum-6.svg", alt: "Neopossum badge"},
+  {file: "neopossum-7.svg", alt: "Neopossum badge"},
+  {file: "neopossum-8.svg", alt: "Neopossum badge"},
+  {file: "neopossum-9.svg", alt: "Neopossum badge"},
+  {file: "neopossum-10.svg", alt: "Neopossum badge"},
+].map((b) => (
+  <div key={b.file} className="col col--4" style={{display: "flex", alignItems: "center", justifyContent: "center", padding: "0.5rem"}}>
+    <img src={`/img/artwork/badges/${b.file}`} alt={b.alt} style={{height: "90px", width: "auto", maxWidth: "100%"}} />
+  </div>
+))}
 </div>
 
 ## Community fun
