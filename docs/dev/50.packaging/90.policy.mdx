@@ -3,6 +3,30 @@ sidebar_label: Catalog policy
 title: YunoHost's policy regarding the apps included in the official catalog
 ---
 
+You can package any application you want to run on your server and/or share it with people as a single package or [through custom catalog file](/dev/packaging/policy/#what-to-do-if-youre-not-happy-with-these-criterias).
+
+You are also welcome to suggest an app for the [wishlist](https://apps.yunohost.org/wishlist) and/or offer a package for integration to the [YunoHost official apps catalog](https://apps.yunohost.org), which is the one provided by default with every YunoHost instances.
+
+Please note that such submission is nevertheless **subject to review by Regular Contributors** who have to endorse it. This has to be because even though variety of alternatives is valued in this catalog, every new package integration is an additional maintenance effort to be provided on the long term by YunoHost community.
+To put it differently, the official catalog is a curation of apps thought to offer variety to some extent as well as quality. It does not aim at packaging every existing app.
+
+Therefore, when suggesting the integration of a new app package to the official catalog, please make sure that:
+
+- the **upstream app**:
+
+    - is released under a [free license](https://doc.yunohost.org/en/dev/packaging/policy/#license);
+    - does not promote features or spirit that go against [YunoHost principles](https://doc.yunohost.org/en/dev/packaging/policy/#nature-of-the-app);
+    - has a [community](https://doc.yunohost.org/en/dev/packaging/policy/#app-community);
+    - is not meant for a too niche use case (for example Speckle Server and Gophish were rejected in the past for such reason);
+    - is not meant for a use case already covered by several apps of the official catalog without obvious added value. We want variety but not too many apps for the same use case either;
+    - is not overly complex to deploy or resource-hungry compared to the features it offers;
+    - is not mostly vibecoded,
+
+- The **YunoHost package** (if already crafted):
+
+    - follows [example_ynh](https://github.com/YunoHost/example_ynh/) structure
+    - favors the use YunoHost apps helpers whenever possible (rather than a custom reimplementation to do the same thing).
+
 ### License
 
 The rule of thumb is that we only include software licensed under a free-software license in the official app catalog.
@@ -26,19 +50,32 @@ If you run YunoHost for your business, you are responsible for doing your due di
 
 In addition, the YunoHost team decided to not include apps in the official catalog if they:
 
-- are overly complex to deploy or resource-hungry compared to their features ;
-- only apply to super niche use cases ;
-- promote cryptocurrencies ;
-- promote AI for purposes deemed futile compared to the ecological and sociological costs involved behind the scenes ;
+- promote cryptocurrencies;
+- promote AI for purposes deemed futile compared to the ecological and sociological costs involved behind the scenes;
 - promote shady activities such as tracking/stalking people.
 
 The team may make exceptions to these criteria on a case-by-case basis, on its own volition. The team may also amend this list with other criteria in the future.
 
+### App community
+
+An app with a community - that has a tangible audience and quite a number of contributors (helping with code and reporting issues) - is a strong indicator that an app will be sustained over time and is worth packaging.
+
+On the contrary, some apps are created for someone's specific need, are shared online with a limited audience, and eventually the original developper lose interest for it and no ones ensures maintenance.
+
+This situation is annoying:
+- for maintainers who spent time to package/maintain a YunoHost package that will have had a very limited lifetime
+- for end users who started to get used to an app that has to be removed as it may be broken upstream or unsafe (old dependencies, unpatched vulnerabilities, etc.).
+- for YunoHost server admins who may have to find a replacement for their users and migrate their data to the new app if possible.
+
+Stepping on such short-lived apps has become more and more frequent with the advent of LLMs. Also to avoid wasting everyone's time, YunoHost official catalog will mostly consider for integration upstream apps that are:
+- older than 1 year old (with sustained maintenance)
+- have at least 5 human contributors (issues, PRs, etc.)
+
 ### What to do if you're not happy with these criterias
 
-These editorial choices do not mean that apps infringing them cannot be created, merely that they won't be included in the official catalog.
-You are free to:
+Above-mentioned editorial choices obviously do not mean that apps infringing them cannot be packaged and released on your side, but simply that they won't be included in the official catalog.
+You remain free to:
 
-- [Develop your own application packages](/dev/packaging/) (though support may be limited due to aforementioned criteria)
-- Manually install any application by using `yunohost app install <url_to_git_repo_ynh>`
-- Create and add a custom catalog source within `/etc/yunohost/apps_catalog.yml`
+- [Develop your own application packages](/dev/packaging/) (though YunoHost contributors might not spend much time supporting you for such specific case considered as out of the scope of YunoHost project);
+- Manually install any application by using `yunohost app install <url_to_git_repo_ynh>`. If you wish to install an app package that you did not package/review yourself and that is coming from an unofficial source, be aware that this may come with additional security risks that may potentially compromise your server;
+- Create and add a custom catalog source within `/etc/yunohost/apps_catalog.yml` to enable automatic upgrade for your unofficial app packages.
