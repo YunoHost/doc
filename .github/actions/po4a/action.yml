@@ -14,3 +14,5 @@ runs:
   - name: Tweak enabled locales according to Weblate statistics (keep langs with >= 5% translated)
     shell: bash
     run: DOC_WEBLATE_TOKEN=${{ secrets.DOC_WEBLATE_TOKEN }} scripts/update_linguas.sh
+    env:
+      DOC_WEBLATE_TOKEN: ${{ secrets.DOC_WEBLATE_TOKEN }}
