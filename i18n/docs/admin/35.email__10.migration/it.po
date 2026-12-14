@@ -52,14 +52,14 @@ msgstr "ImapSync"
 #. type: Plain text
 #: docs/admin/35.email/10.migration.mdx:16
 #, no-wrap
-msgid "[ImapSync site](http://imapsync.lamiral.info/)\n"
-msgstr "[Sito web di ImapSync](http://imapsync.lamiral.info/)\n"
+msgid "[ImapSync site](https://imapsync.lamiral.info/)\n"
+msgstr "[Sito web di ImapSync](https://imapsync.lamiral.info/)\n"
 
 #. type: Plain text
 #: docs/admin/35.email/10.migration.mdx:18
 #, no-wrap
-msgid "Install ImapSync on your client computer by following this [guide](http://imapsync.lamiral.info/INSTALL):\n"
-msgstr "Installate ImapSync sul pc client seguendo questa [guida](http://imapsync.lamiral.info/INSTALL) :\n"
+msgid "Install ImapSync on your client computer by following this [guide](https://imapsync.lamiral.info/INSTALL):\n"
+msgstr "Installate ImapSync sul pc client seguendo questa [guida](https://imapsync.lamiral.info/INSTALL) :\n"
 
 #. type: Plain text
 #: docs/admin/35.email/10.migration.mdx:24

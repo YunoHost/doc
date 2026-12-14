@@ -36,10 +36,10 @@ msgstr "DNS с динамическим IP-адресом"
 #. type: Fenced div block (warning)
 #: docs/admin/45.tutorials/05.domains/dns_dynamicip.mdx:5
 #, no-wrap
-msgid "Before going further, make sure your global IP address is dynamic with: [`ip.yunohost.org`](http://ip.yunohost.org/). The global IP address of your box changes almost every day.\n"
+msgid "Before going further, make sure your global IP address is dynamic with: [`ip.yunohost.org`](https://ip.yunohost.org/). The global IP address of your box changes almost every day.\n"
 msgstr ""
 "Прежде чем продолжить, убедитесь, что ваш глобальный IP-адрес является "
-"динамическим, используя: [`ip.yunohost.org`](http://ip.yunohost.org/). "
+"динамическим, используя: [`ip.yunohost.org`](https://ip.yunohost.org/). "
 "Глобальный IP-адрес вашего устройства меняется почти каждый день.\n"
 
 #. type: Plain text
@@ -83,13 +83,13 @@ msgstr ""
 #: docs/admin/45.tutorials/05.domains/dns_dynamicip.mdx:24
 #, no-wrap
 msgid ""
-"- [OVH](http://ovh.com/)\n"
+"- [OVH](https://ovh.com/)\n"
 "- [GoDaddy](https://godaddy.com/)\n"
-"- [Gandi](http://gandi.net/)\n"
+"- [Gandi](https://gandi.net/)\n"
 "- [Namecheap](https://www.namecheap.com/)\n"
 "- [BookMyName](https://www.bookmyname.com/)\n"
 msgstr ""
-"- [OVH](http://ovh.com/)\n"
+"- [OVH](https://ovh.com/)\n"
 "- [GoDaddy](https://godaddy.com/)\n"
 "- [Gandi](https://www.gandi.net/)\n"
 "- [Namecheap](https://www.namecheap.com/)\n"
