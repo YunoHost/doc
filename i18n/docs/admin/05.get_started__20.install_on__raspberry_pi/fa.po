@@ -2,12 +2,13 @@
 # This file is distributed under the same license as the YunoHost documentation package.
 #
 # نادکارو <nadkaro@riseup.net>, 2026.
+# tituspijean <tituspijean@yunohost.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: 2026-09-29 16:11+0000\n"
-"Last-Translator: نادکارو <nadkaro@riseup.net>\n"
+"PO-Revision-Date: 2026-12-14 10:40+0000\n"
+"Last-Translator: tituspijean <tituspijean@yunohost.org>\n"
 "Language-Team: Persian <https://translate.yunohost.org/projects/yunohost-doc/"
 "05get_started__20install_on__raspberry_pi/fa/>\n"
 "Language: fa\n"
@@ -26,7 +27,7 @@ msgstr ""
 #: docs/admin/05.get_started/20.install_on/wsl.mdx:21
 #, no-wrap
 msgid "<FAIcon icon=\"fa-list-alt\"/> Pre-requisites"
-msgstr "<FAVIcon icon=\"fa-list-alt\"/> پیش‌نیازها"
+msgstr "<FAIcon icon=\"fa-list-alt\"/> پیش‌نیازها"
 
 #. type: Plain text
 #: docs/admin/05.get_started/20.install_on/arm_board.mdx:49
