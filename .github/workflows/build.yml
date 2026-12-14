@@ -27,6 +27,8 @@ jobs:
 
       - name: Install translation tools
         uses: ./.github/actions/po4a
+        env:
+          DOC_WEBLATE_TOKEN: ${{ secrets.DOC_WEBLATE_TOKEN }}
 
       - name: List translated .mdx using the .po from po4a/weblate
         shell: bash
