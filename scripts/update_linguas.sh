@@ -5,7 +5,7 @@ set -x
 SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 DOCDIR=$(dirname "$SCRIPT_DIR")
 
-if [ -n ${DOC_WEBLATE_TOKEN:-} ]; then
+if [ -n "${DOC_WEBLATE_TOKEN:-}" ]; then
 languages=$(curl -fs https://translate.yunohost.org/api/projects/yunohost-doc/languages/?format=json -H "Authorization: Token $DOC_WEBLATE_TOKEN")
 else
 languages=$(curl -fs https://translate.yunohost.org/api/projects/yunohost-doc/languages/?format=json)
