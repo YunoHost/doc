@@ -7,14 +7,14 @@ You can package any application you want to run on your server and/or share it w
 
 You are also welcome to suggest an app for the [wishlist](https://apps.yunohost.org/wishlist) and/or offer a package for integration to the [YunoHost official apps catalog](https://apps.yunohost.org), which is the one provided by default with every YunoHost instances.
 
-Please note that such submission is nevertheless **subject to review by Regular Contributors** who have to endorse it. This has to be because even though variety of alternatives is valued in this catalog, every new package integration is an additional maintenance effort to be provided on the long term by YunoHost community.
+Please note that such submission is nevertheless **subject to review by Regular Contributors** who have to endorse it. Even though we value adding alternatives to this catalog, every new package integration is also seen as an additional maintenance effort to be provided on the long term by YunoHost community.
 To put it differently, the official catalog is a curation of apps thought to offer variety to some extent as well as quality. It does not aim at packaging every existing app.
 
 Therefore, when suggesting the integration of a new app package to the official catalog, please make sure that:
 
 - the **upstream app**:
 
-    - is released under a [free license](https://doc.yunohost.org/en/dev/packaging/policy/#license);
+    - is released under a [free (or almost free) license](https://doc.yunohost.org/en/dev/packaging/policy/#license);
     - does not promote features or spirit that go against [YunoHost principles](https://doc.yunohost.org/en/dev/packaging/policy/#nature-of-the-app);
     - has a [community](https://doc.yunohost.org/en/dev/packaging/policy/#app-community);
     - is not meant for a too niche use case (for example Speckle Server and Gophish were rejected in the past for such reason);
@@ -28,6 +28,7 @@ Therefore, when suggesting the integration of a new app package to the official 
     - favors the use YunoHost apps helpers whenever possible (rather than a custom reimplementation to do the same thing).
 
 Since the upstream application may evolve over time in ways that does not fully align anymore with or conflict with above principles, please note that Regular Contributors reserve the right to flag its YunoHost package with an [antifeature](https://github.com/YunoHost/apps/blob/main/antifeatures.toml) or even, in some cases, to remove it from the catalog (and try to inform the packager about it).
+Additionally, we may show leniency on apps that were already packaged before these rules were actually written down.
 
 ### License
 
