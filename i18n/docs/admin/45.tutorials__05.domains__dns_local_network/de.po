@@ -3,18 +3,21 @@
 # This file is distributed under the same license as the YunoHost documentation package.
 # Automatically generated, 2025.
 #
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: 2025-11-11 19:34+0100\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 17:04+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"45tutorials__05domains__dns_local_network/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:1
@@ -30,10 +33,9 @@ msgstr ""
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:8
-#, fuzzy, no-wrap
-#| msgid "To avoid this you need to:\n"
+#, no-wrap
 msgid "To solve this issue you can:\n"
-msgstr "Um dies zu vermeiden, müssen Sie u. a. :\n"
+msgstr "Um dies zu lösen, kannst du:\n"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:11
@@ -45,17 +47,15 @@ msgstr ""
 
 #. type: Title ##
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:12
-#, fuzzy, no-wrap
-#| msgid "2. Find the local IP of your server"
+#, no-wrap
 msgid "Find the local IP address of your server"
-msgstr "2. Die lokale IP Ihres Servers finden"
+msgstr "Die lokale IP Adresse des Servers finden"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:15
-#, fuzzy, no-wrap
-#| msgid "2. Find the local IP of your server"
+#, no-wrap
 msgid "First you need to find out the local IP of your server\n"
-msgstr "2. Die lokale IP Ihres Servers finden"
+msgstr "Zunächst musst du die lokale IP des Servers herausfinden\n"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_local_network.mdx:19

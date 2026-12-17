@@ -3,20 +3,21 @@
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
 # Henning <daboj757@protonmail.com>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: 2025-12-14 23:03+0000\n"
-"Last-Translator: Henning <daboj757@protonmail.com>\n"
-"Language-Team: German <https://translate.yunohost.org/projects/yunohost-"
-"doc/40backups__15clone_filesystem/de/>\n"
+"PO-Revision-Date: 2026-12-17 19:03+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"40backups__15clone_filesystem/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/40.backups/15.clone_filesystem.mdx:1
@@ -35,6 +36,10 @@ msgstr ""
 #, no-wrap
 msgid "Making full system images can be a complementary or alternative way to backup your machine. The advantage is that your system can be restored to the exact state it was in at the time of the backup.\n"
 msgstr ""
+"Das Erstellen vollständiger Systemabbilder kann eine ergänzende oder "
+"alternative Möglichkeit zum Backup des Servers darstellen. Der Vorteil "
+"besteht darin, dass das System genau in den Zustand zurückversetzt werden "
+"kann, in dem es sich zum Zeitpunkt des Backup befand.\n"
 
 #. type: Plain text
 #: docs/admin/40.backups/15.clone_filesystem.mdx:13
@@ -46,7 +51,7 @@ msgstr ""
 #: docs/admin/40.backups/15.clone_filesystem.mdx:14
 #, no-wrap
 msgid "Creating a snapshot"
-msgstr ""
+msgstr "Einen Snapshot erstellen"
 
 #. type: Plain text
 #: docs/admin/40.backups/15.clone_filesystem.mdx:17

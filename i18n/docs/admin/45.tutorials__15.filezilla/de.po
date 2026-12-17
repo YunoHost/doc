@@ -2,30 +2,34 @@
 # This file is distributed under the same license as the YunoHost documentation.
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 17:04+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"45tutorials__15filezilla/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: sidebar_label
 #: docs/admin/45.tutorials/15.filezilla.mdx:1
 #, no-wrap
 msgid "Transfer files"
-msgstr ""
+msgstr "Dateien übertragen"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/45.tutorials/15.filezilla.mdx:1
 #, no-wrap
 msgid "Exchange files with your server using a graphical interface"
 msgstr ""
+"Dateien mit dem Server über eine graphische Benutzeroberfläche austauschen"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/15.filezilla.mdx:7
@@ -43,7 +47,7 @@ msgstr ""
 #: docs/admin/45.tutorials/15.filezilla.mdx:10
 #, no-wrap
 msgid "Download and install FileZilla"
-msgstr ""
+msgstr "Download und Installation von FileZilla"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/15.filezilla.mdx:13

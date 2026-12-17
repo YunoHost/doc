@@ -2,18 +2,21 @@
 # This file is distributed under the same license as the YunoHost documentation.
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 19:03+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"45tutorials__35email_configure_relay/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Plain text
 #: docs/admin/05.get_started/20.install_on/_configuration.mdx:18
@@ -60,7 +63,7 @@ msgstr ""
 #: docs/admin/45.tutorials/35.email_configure_relay.mdx:1
 #, no-wrap
 msgid "Configure SMTP relay"
-msgstr ""
+msgstr "SMTP Relay konfigurieren"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/35.email_configure_relay.mdx:9
@@ -72,7 +75,7 @@ msgstr ""
 #: docs/admin/45.tutorials/35.email_configure_relay.mdx:10
 #, no-wrap
 msgid "What is an SMTP relay?"
-msgstr ""
+msgstr "Was ist ein SMTP Relay?"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/35.email_configure_relay.mdx:14

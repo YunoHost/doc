@@ -2,24 +2,27 @@
 # This file is distributed under the same license as the YunoHost documentation.
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-06-04 14:05+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 19:03+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"50troubleshooting__15noaccess/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/50.troubleshooting/15.noaccess.mdx:1
 #, no-wrap
 msgid "Get access back into YunoHost"
-msgstr ""
+msgstr "Zugriff auf YunoHost wiedererlangen"
 
 #. type: Plain text
 #: docs/admin/50.troubleshooting/15.noaccess.mdx:6
@@ -32,6 +35,10 @@ msgstr ""
 #, no-wrap
 msgid "This page will help you diagnose the issue, get back access, and if needed repair your system. Most common causes are listed first, so follow the tutorial from top to bottom.\n"
 msgstr ""
+"Diese Seite hilft dir dabei, das Problem zu diagnostizieren, den Zugriff "
+"wiederherzustellen und das System bei Bedarf zu reparieren. Die häufigsten "
+"Ursachen sind zuerst aufgeführt; folge daher der Anleitung von oben nach "
+"unten.\n"
 
 #. type: Title ##
 #: docs/admin/50.troubleshooting/15.noaccess.mdx:9

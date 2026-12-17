@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the YunoHost documentation.
 #
 # Leander Schlichting <email@leanderschlichting.org>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-04-19 08:39+0000\n"
-"PO-Revision-Date: 2025-11-25 00:39+0000\n"
-"Last-Translator: Leander Schlichting <email@leanderschlichting.org>\n"
-"Language-Team: German <https://translate.yunohost.org/projects/yunohost-"
-"doc/05get_started__05methods/de/>\n"
+"PO-Revision-Date: 2026-12-17 16:52+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"05get_started__05methods/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/05.get_started/05.methods.mdx:1
@@ -25,10 +26,11 @@ msgstr "Wähle deinen Self-Hosting-Modus"
 
 #. type: Plain text
 #: docs/admin/05.get_started/05.methods.mdx:7
-#, fuzzy, no-wrap
-#| msgid "You can host yourself at home (on a small computer), or on a remote server. Each solution has their pros and cons:\n"
+#, no-wrap
 msgid "You can host yourself at home (on a small computer), or on a remote server. Each solution has its pros and cons:\n"
-msgstr "Sie können zu Hause (auf einem kleinen Computer) oder auf einem Remote-Server hosten. Jede Lösung hat ihre Vor- und Nachteile:\n"
+msgstr ""
+"Du kannst zu Hause (auf einem kleinen Computer) oder auf einem Remote-Server "
+"hosten. Jede Lösung hat ihre Vor- und Nachteile:\n"
 
 #. type: Title ##
 #: docs/admin/05.get_started/05.methods.mdx:8

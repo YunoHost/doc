@@ -3,31 +3,34 @@
 # This file is distributed under the same license as the YunoHost documentation package.
 # Automatically generated, 2025.
 #
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: 2025-11-11 19:34+0100\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-17 17:04+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"45tutorials__05domains__dns_subdomains/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Title ###
 #: docs/admin/45.tutorials/05.domains/dns_nohost_me.mdx:19
 #: docs/admin/45.tutorials/05.domains/dns_subdomains.mdx:5
 #, no-wrap
 msgid "Subdomains"
-msgstr ""
+msgstr "Subdomains"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/45.tutorials/05.domains/dns_subdomains.mdx:1
 #, no-wrap
 msgid "DNS and subdomains for the applications"
-msgstr ""
+msgstr "DNS und Subdomains für die Apps"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_subdomains.mdx:8
@@ -49,10 +52,9 @@ msgstr ""
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_subdomains.mdx:14
-#, fuzzy, no-wrap
-#| msgid "The recommended configuration typically looks like this:\n"
+#, no-wrap
 msgid "If your DNS configuration looks like:\n"
-msgstr "Die empfohlene Konfiguration sieht typischerweise so aus:\n"
+msgstr "Wenn die DNS Konfiguration so aussieht:\n"
 
 #. type: Plain text
 #: docs/admin/45.tutorials/05.domains/dns_subdomains.mdx:25

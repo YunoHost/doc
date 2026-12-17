@@ -4,12 +4,13 @@
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
 # Henning <daboj757@protonmail.com>, 2025.
 # Terio Smith <valid.coyote.maco@hidingmail.com>, 2026.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-01-04 16:21+0000\n"
-"PO-Revision-Date: 2026-03-03 17:22+0000\n"
-"Last-Translator: Terio Smith <valid.coyote.maco@hidingmail.com>\n"
+"PO-Revision-Date: 2026-12-17 16:52+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
 "Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
 "05get_started__10providers__05registrar__ovh__manualdns/de/>\n"
 "Language: de\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: sidebar_label
 #: docs/admin/05.get_started/10.providers/05.registrar/ovh/manualdns.mdx:1
@@ -29,7 +30,7 @@ msgstr "OVH manuelle DNS-Konfiguration"
 #: docs/admin/05.get_started/10.providers/05.registrar/ovh/manualdns.mdx:1
 #, no-wrap
 msgid "DNS Configuration with OVH"
-msgstr ""
+msgstr "DNS Konfiguration mit OVH"
 
 #. type: Plain text
 #: docs/admin/05.get_started/10.providers/05.registrar/ovh/manualdns.mdx:7
