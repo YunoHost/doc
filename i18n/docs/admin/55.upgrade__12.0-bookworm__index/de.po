@@ -3,12 +3,13 @@
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
 # Henning <daboj757@protonmail.com>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2025-11-11 01:24+0100\n"
-"PO-Revision-Date: 2025-12-14 23:03+0000\n"
-"Last-Translator: Henning <daboj757@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-17 19:03+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
 "Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
 "55upgrade__120-bookworm__index/de/>\n"
 "Language: de\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Title ##
 #: docs/admin/55.upgrade/11.0-bullseye.mdx:7
@@ -31,6 +32,9 @@ msgstr "Wichtige Notizen"
 #, no-wrap
 msgid "- The YunoHost team did its best to make sure that the migration is as smooth as possible and was tested over the course of several months in several cases.\n"
 msgstr ""
+"- Das YunoHost-Team hat sein Bestes getan, um sicherzustellen, dass die "
+"Migration so reibungslos wie möglich verläuft, und hat dies über mehrere "
+"Monate hinweg in verschiedenen Fällen getestet.\n"
 
 #. type: Plain text
 #: docs/admin/55.upgrade/11.0-bullseye.mdx:14

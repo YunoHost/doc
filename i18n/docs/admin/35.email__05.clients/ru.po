@@ -7,17 +7,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-11-11 23:13+0000\n"
-"PO-Revision-Date: 2026-08-24 15:43+0000\n"
+"PO-Revision-Date: 2026-12-16 23:55+0000\n"
 "Last-Translator: Alekseï <support@digiology.org>\n"
-"Language-Team: Russian <https://translate.yunohost.org/projects/yunohost-"
-"doc/35email__05clients/ru/>\n"
+"Language-Team: Russian <https://translate.yunohost.org/projects/yunohost-doc/"
+"35email__05clients/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: docs/admin/35.email/05.clients.mdx:1
@@ -149,10 +149,9 @@ msgstr "- Снова введите имя вашего домена в поле
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:62
-#, fuzzy, no-wrap
-#| msgid "<TabItem value=\"dekko\" label=\"Dekko\">\n"
+#, no-wrap
 msgid "<TabItem value=\"outlook\" label=\"Microsoft Outlook\">\n"
-msgstr "<TabItem value=\"dekko\" label=\"Dekko\">\n"
+msgstr "<TabItem value=\"outlook\" label=\"Microsoft Outlook\">\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:65
@@ -161,18 +160,28 @@ msgid ""
 "IMPORTANT!\n"
 "Do not use the securtiy hardeing advice for Postfix with TLS 1.3 in yunohost.\n"
 msgstr ""
+"ВАЖНО!\n"
+"Не применяйте рекомендации по повышению безопасности Postfix "
+"(с использованием TLS 1.3) в YunoHost.\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:67
 #, no-wrap
 msgid "Outlook Classic and Outlook modern on Windows or Apple MacOS don't support TLS 1.3 for SMTP server. So do not set the postfix to \"Modern (TLS 1.3 only)\" setting on this page: https://your-yunohost-HOSTNAME/yunohost/admin/#/tools/settings/security\n"
 msgstr ""
+"Классическая и современная версии Outlook для Windows или Apple macOS не "
+"поддерживают протокол TLS 1.3 при работе с SMTP-сервером. Поэтому не "
+"выбирайте для Postfix настройку «Modern (TLS 1.3 only)» "
+"(«Современная — только TLS 1.3») на этой странице: https://your-"
+"yunohost-HOSTNAME/yunohost/admin/#/tools/settings/security\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:69
 #, no-wrap
 msgid "You can only use \"Intermediate (allow TLS 1.2)\" with Microsoft Outlook as of 9.3.2026.\n"
 msgstr ""
+"Начиная с 9 марта 2026 года, при работе с Microsoft Outlook можно будет "
+"использовать только вариант «Intermediate (allow TLS 1.2)».\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:72
@@ -181,6 +190,9 @@ msgid ""
 "Documenation about postfix hardeing:\n"
 "https://doc.yunohost.org/en/admin/security#hardening-cipher-used-by-nginx-ssh-dovecot-postfix\n"
 msgstr ""
+"Документация по повышению защищённости Postfix:\n"
+"https://doc.yunohost.org/en/admin/security#hardening-cipher-used-by-nginx-"
+"ssh-dovecot-postfix\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:75
@@ -189,6 +201,10 @@ msgid ""
 "More information about some tests an versions:\n"
 "https://forum.yunohost.org/t/outlook-classic-or-modern-doesnt-work-with-smtp-postfix-modern-tls-1-3-only-setting/41773\n"
 msgstr ""
+"Дополнительная информация о некоторых тестах и версиях:\n"
+"https://forum.yunohost.org/t/"
+"outlook-classic-or-modern-doesnt-work-with-smtp-postfix-modern-tls-1-3-only-setting/"
+"41773\n"
 
 #. type: Plain text
 #: docs/admin/35.email/05.clients.mdx:78

@@ -3,12 +3,13 @@
 #
 # Languages add-on <noreply-addon-languages@weblate.org>, 2025.
 # Henning <daboj757@protonmail.com>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2025-11-11 01:24+0100\n"
-"PO-Revision-Date: 2025-12-14 23:03+0000\n"
-"Last-Translator: Henning <daboj757@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-17 16:52+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
 "Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
 "55upgrade__index/de/>\n"
 "Language: de\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Title ##
 #: docs/admin/55.upgrade/11.0-bullseye.mdx:19
@@ -38,7 +39,7 @@ msgstr ""
 #: docs/admin/55.upgrade/index.mdx:1
 #, no-wrap
 msgid "✨ Upgrades"
-msgstr ""
+msgstr "✨ Upgrades"
 
 #. type: Plain text
 #: docs/admin/55.upgrade/index.mdx:8

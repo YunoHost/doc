@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the YunoHost documentation.
 #
 # Leander Schlichting <email@leanderschlichting.org>, 2025.
+# g-rppl <tech.g_r@mailbox.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: YunoHost documentation VERSION\n"
 "POT-Creation-Date: 2026-04-19 08:39+0000\n"
-"PO-Revision-Date: 2025-11-25 00:39+0000\n"
-"Last-Translator: Leander Schlichting <email@leanderschlichting.org>\n"
-"Language-Team: German <https://translate.yunohost.org/projects/yunohost-"
-"doc/05get_started__40post_install__15port_forwarding/de/>\n"
+"PO-Revision-Date: 2026-12-17 17:22+0000\n"
+"Last-Translator: g-rppl <tech.g_r@mailbox.org>\n"
+"Language-Team: German <https://translate.yunohost.org/projects/yunohost-doc/"
+"05get_started__40post_install__15port_forwarding/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.2\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #. type: Yaml Front Matter Hash Value: description
 #: docs/admin/05.get_started/40.post_install/15.port_forwarding.mdx:1
@@ -50,14 +51,11 @@ msgstr "0. Offene Ports diagnostizieren"
 
 #. type: Plain text
 #: docs/admin/05.get_started/40.post_install/15.port_forwarding.mdx:13
-#, fuzzy, no-wrap
-#| msgid ""
-#| "The new diagnosis tool introduced in 3.8 can be used to diagnose that ports are\n"
-#| "correctly exposed.\n"
+#, no-wrap
 msgid "The diagnosis tool can be used to verify that all necessary ports are exposed to the Internet.\n"
 msgstr ""
-"Sobald die Umleitungen konfiguriert sind, können Sie mit dem in YunoHost 3.8 eingeführten Diagnosewerkzeug überprüfen, ob\n"
-"die Ports korrekt freigegeben sind.\n"
+"Das Diagnosewerkzeug kann zur Überprüfung verwendet werden, ob alle "
+"notwendigen Ports korrekt freigegeben sind.\n"
 
 #. type: Title ###
 #: docs/admin/05.get_started/40.post_install/15.port_forwarding.mdx:14
