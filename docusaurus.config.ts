@@ -59,6 +59,7 @@ const config: Config = {
       onBrokenMarkdownLinks: 'throw',
       onBrokenMarkdownImages: 'throw',
     },
+    mermaid: true,
   },
 
   presets: [
@@ -106,6 +107,10 @@ const config: Config = {
         return acc;
       }, {})),
     },
+  ],
+
+  themes: [
+    '@docusaurus/theme-mermaid',
   ],
 
   themeConfig: {
